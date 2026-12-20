@@ -196,7 +196,7 @@ hobbies:
 </div> -->
 
 <br/>
-
+<!-- 
 <h2 align="left">
   <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" alt="📊" width="35" height="35" align="center">
   &nbsp;<b>Statistics</b>
@@ -206,7 +206,7 @@ hobbies:
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Barshan-Majumdar&theme=tokyonight&hide_border=false" alt="Barshan-Majumdar GitHub Streak Stats" />
 </div>
 
-<br/>
+<br/> -->
 <!-- <p align="center">
   <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
     <img src="https://raw.githubusercontent.com/Barshan-Majumdar/Barshan-Majumdar/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
